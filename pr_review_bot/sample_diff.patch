@@ -1,0 +1,43 @@
+diff --git a/fee_calculator.py b/fee_calculator.py
+index e69de29..8f3a1c2 100644
+--- a/fee_calculator.py
++++ b/fee_calculator.py
+@@ -1,0 +2,25 @@
++import requests
++
++API_KEY = ""
++
++
++def get_account_balance(account_id):
++    url = "https://internal-api.example.com/accounts/" + account_id
++    try:
++        resp = requests.get(url)
++        return resp.json()["balance"]
++    except Exception:
++        pass
++
++
++def calculate_fee(account_id, rate):
++    balance = get_account_balance(account_id)
++    print("balance is", balance)
++    fee = balance * rate
++    # TODO: handle negative balances properly
++    return fee
++
++
++def run_query(user_input):
++    query = f"SELECT * FROM accounts WHERE name = '{user_input}'"
++    return query
+diff --git a/utils.py b/utils.py
+index e69de29..1a2b3c4 100644
+--- a/utils.py
++++ b/utils.py
+@@ -1,0 +2,8 @@
++def is_active(user):
++    if user.status == True:
++        return True
++    return False
++
++
++def divide(a, b):
++    return a / b

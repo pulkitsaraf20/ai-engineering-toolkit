@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TCK-1001",
+    "title": "Production login is down for all users",
+    "description": "Starting at 9:14am all users are getting a 500 error when trying to log in. This is affecting every client on the platform right now."
+  },
+  {
+    "id": "TCK-1002",
+    "title": "Possible unauthorized access to admin panel",
+    "description": "A user reported they were able to view another client's account balance by changing the account ID in the URL. Looks like an authorization bypass."
+  },
+  {
+    "id": "TCK-1003",
+    "title": "Fee calculation report takes 45 seconds to load",
+    "description": "The monthly fee summary report has gotten noticeably slower over the last two weeks, especially for accounts with high transaction volume."
+  },
+  {
+    "id": "TCK-1004",
+    "title": "Client balance shows incorrect data after reconciliation job",
+    "description": "One client's balance in the dashboard doesn't match the balance in the ledger export. Seems to have started after last night's batch job ran."
+  },
+  {
+    "id": "TCK-1005",
+    "title": "Would be nice to have dark mode",
+    "description": "A few users on the team have asked if we could add a dark mode option to the dashboard. Not urgent, just a nice to have."
+  },
+  {
+    "id": "TCK-1006",
+    "title": "How do I export transaction history to CSV?",
+    "description": "New client is asking how to export their transaction history. Couldn't find it in the docs quickly."
+  },
+  {
+    "id": "TCK-1007",
+    "title": "Search page freezes on large result sets",
+    "description": "When a query returns more than ~5000 rows the search page hangs the browser tab for 10-15 seconds."
+  },
+  {
+    "id": "TCK-1008",
+    "title": "Typo in the footer copyright year",
+    "description": "Footer still says 2025, should be updated."
+  }
+]
